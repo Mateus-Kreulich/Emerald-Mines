@@ -1,0 +1,2 @@
+# Visual G PBR — By Addicty
+Nine GLB segments now contain UV coordinates, embedded base color, normal and metallic-roughness textures. GLB structure and ZIP integrity validated locally. Import Segment00–08 into Roblox Studio, preserving scale and orientation, then place MeshParts in ReplicatedStorage/DragaoCelestialAssets. Verify SurfaceAppearance, joints and flight in Play mode. Studio and Roblox asset publication not performed. Binary ZIP not included in this commit.
