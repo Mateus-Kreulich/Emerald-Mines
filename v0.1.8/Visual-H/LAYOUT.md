@@ -1,0 +1,2 @@
+# Visual H — By Addicty
+Map 724.077343935 studs square. Mine floors 100×100, pitch 116, floor gap 16, structural wall clearance 18.04. Mine centers (X,Z), in ID order: (-290,-290),(-174,-290),(-58,-290),(58,-290),(174,-290),(290,-290),(290,-174),(290,-58),(290,58),(290,174),(290,290),(174,290),(-58,290),(-174,290),(-290,290),(-290,174),(-290,58),(-290,-58),(-290,-174). Entrances face inward. Arena 120×120 at (0,165). 19×1728 ore blocks preserved. Static bounds and ZIP integrity checked locally. Studio test, dragon asset import and binary ZIP upload pending.
